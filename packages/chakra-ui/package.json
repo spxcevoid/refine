@@ -63,10 +63,10 @@
     "esbuild-copy-static-files": "^0.1.0",
     "esbuild-plugin-inline-image": "^0.0.8",
     "identity-obj-proxy": "^3.0.0",
-    "react-router": "^7.0.2",
+    "react-router": "^8.3.0",
     "tsup": "^6.7.0",
     "typescript": "^5.8.3",
-    "vitest": "^2.1.8"
+    "vitest": "^3.2.6"
   },
   "peerDependencies": {
     "@chakra-ui/react": "^2.5.1",
